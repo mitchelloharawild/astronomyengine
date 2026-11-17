@@ -1,6 +1,13 @@
 url: https://pkg.mitchelloharawild.com/astronomyengine/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The astronomyengine hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   bslib:
     preset: shiny
     bg: "#0a0e27"
