@@ -21,12 +21,14 @@ You can install the released version of astronomyengine from
 [CRAN](https://CRAN.R-project.org) with:
 
 ``` r
+
 install.packages("astronomyengine")
 ```
 
 And the development version from [GitHub](https://github.com/) with:
 
 ``` r
+
 # install.packages("pak")
 pak::pak("mitchelloharawild/astronomyengine")
 ```
@@ -34,6 +36,7 @@ pak::pak("mitchelloharawild/astronomyengine")
 ## Usage
 
 ``` r
+
 library(astronomyengine)
 # All functions accept a `POSIXct` time as input.
 # Here we use a reference time of 2025-02-19 12:00 UTC for all examples.
@@ -53,6 +56,7 @@ Find the next sunrise at a given location — here, Sydney Observatory
 (latitude −33.87°, longitude 151.21°):
 
 ``` r
+
 astro_search_rise_set(
   astro_body[["SUN"]], now,
   latitude = -33.8688, longitude = 151.2093
@@ -67,6 +71,7 @@ returns the Moon’s phase as an angle in degrees: 0° = new moon, 90° =
 first quarter, 180° = full moon, 270° = third quarter.
 
 ``` r
+
 astro_moon_phase(now)
 #> [1] 256.4968
 ```
@@ -77,6 +82,7 @@ Search for the next time the Moon reaches a specific phase angle. Use
 180° for a full moon:
 
 ``` r
+
 astro_search_moon_phase(180, now, limit_days = 30)
 #> [1] "2025-03-14 06:55:19 UTC"
 ```
@@ -86,6 +92,7 @@ astro_search_moon_phase(180, now, limit_days = 30)
 Find the next solar eclipse visible anywhere on Earth:
 
 ``` r
+
 eclipse <- search_global_solar_eclipse(now)
 eclipse
 #> $status
@@ -121,6 +128,7 @@ Sun. These are rare — the next one after February 2025 is in November
 2032:
 
 ``` r
+
 astro_search_transit(astro_body[["MERCURY"]], now)
 #> $start
 #> [1] "2032-11-13 06:41:48 UTC"
@@ -141,6 +149,7 @@ astro_search_transit(astro_body[["MERCURY"]], now)
 returns all four seasonal turning points for a given year:
 
 ``` r
+
 astro_seasons(2025)
 #> $mar_equinox
 #> [1] "2025-03-20 09:01:26 UTC"
