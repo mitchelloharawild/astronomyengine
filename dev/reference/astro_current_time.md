@@ -24,5 +24,5 @@ with microsecond resolution.
 
 ``` r
 astro_current_time()
-#> [1] "2026-12-18 04:47:23 UTC"
+#> [1] "2026-12-18 04:50:04 UTC"
 ```
